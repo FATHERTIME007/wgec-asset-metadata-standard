@@ -1,0 +1,44 @@
+{
+  "standard": "WGEC Asset Metadata Standard",
+  "fields_required": 17,
+  "fields": {
+    "01_title_scene_id": "EXAMPLE-SCENE-01 plate A",
+    "02_creator_author": "Jane Example (EXAMPLEPERSONA)",
+    "03_credit_generator": "Generated via Grok Imagine, account of Jane Example (EXAMPLEPERSONA); Jane Example's primary resource; edited by the example crew to Jane Example's specifications and directives",
+    "04_dates": {
+      "created": "2026-01-01T12:00:00-06:00",
+      "modified": "2026-01-02T09:30:00-06:00"
+    },
+    "05_editing_software": "DaVinci Resolve Studio 21.1.1.10",
+    "06_rev_number": "REV1",
+    "07_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "08_rights_status": "Original work, all rights reserved, Circle 7 Media",
+    "09_copyright_usage_terms": "(c) 2026 Circle 7 Media. Internal editing copy, not for redistribution.",
+    "10_keywords_description": "EXAMPLE: storm clouds, wide, night",
+    "11_credential_watermark_status": "none",
+    "12_published_by": "Circle 7 Media",
+    "12_published_edit_date": "2026-01-02",
+    "13_project_title": "WHERE GOOD AND EVIL COLLIDE",
+    "14_tool_chain_generation_resource": {
+      "generator": "Grok Imagine",
+      "model_and_version": "unknown (flagged)",
+      "account": "account of Jane Example (EXAMPLEPERSONA)",
+      "prompt_id_or_share_link": "unknown (flagged)",
+      "generation_timestamp": "2026-01-01T11:45:00-06:00",
+      "parent_sha256": "none"
+    },
+    "15_lineage_parent_assets": "none",
+    "16_ai_disclosure": "AI-assisted (Grok Imagine)",
+    "17_session_ticket_reference": "EXAMPLE-TICKET-0001"
+  },
+  "optional_music_fields": {
+    "isrc": "",
+    "upc_ean": "",
+    "iswc": "",
+    "writer_ipi": "",
+    "publisher_ipi": "",
+    "pro_work_id": "",
+    "composer": ""
+  },
+  "_EXAMPLE": "EXAMPLE ONLY. Made-up values showing the shape of a filled record. Not a real asset."
+}
